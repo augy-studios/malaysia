@@ -26,10 +26,19 @@ Every page fetches its data from this site's own `/api/*` serverless functions r
 - No database for the pages - each is a stateless read-through cache of a public feed, so **Supabase is not used**. Prayer alerts alone keep state, in Upstash Redis.
 - Installable PWA (`manifest.json` + `sw.js`): the service worker precaches the app shell and each page, uses network-first for `/api/*` so live data stays fresh while the shell works offline, and shows prayer alert notifications.
 
+## Liquid glass
+
+The top bar, the dialogs and the full screen map's floating buttons are liquid
+glass, to `docs/liquid-glass-spec.md` at the repo root: they bend the page
+behind them in Chromium, and are frosted with lit edges elsewhere. Cards are
+content, so they stay plain. `js/glass-page.js` and `css/liquid-glass.css` are
+copied from the spec unchanged; `js/glass.js` says what is glass here. Graphics
+Low in the theme window brings back the plain frosted glass.
+
 ## Design system
 
 - Font: **Jua** everywhere.
-- Glassmorphism styling only - static/flat theme colours, no gradients, orbs, or blobs in backgrounds.
+- Glass for bars, dialogs and map controls, plain cards - static/flat theme colours, no gradients, orbs, or blobs in backgrounds.
 - Seven selectable accent themes (all light, picked via the palette button in the top bar): Classic, Not green 1-5, and Really really light green. See `css/themes.css`.
 - Shared CSS in `css/base.css`, shared theme/modal/service-worker logic in `js/theme.js`, shared inline-SVG icon set in `js/icons.js` (the site uses no emoji anywhere - every icon is an SVG).
 

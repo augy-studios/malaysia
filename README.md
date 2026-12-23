@@ -14,6 +14,8 @@ All of the actual site code lives in [`main-site/`](main-site/README.md) - see t
 
 There is no backend database - every page is a stateless, cached read of a public feed.
 
+The top bar, dialogs and map controls are liquid glass, explained in [docs/liquid-glass-spec.md](docs/liquid-glass-spec.md), with a High and Low graphics setting in the theme window.
+
 ## Contributing
 
 Issues and pull requests are welcome. This project follows the [Contributor Covenant Code of Conduct](CODE_OF_CONDUCT.md) - please read it before participating.

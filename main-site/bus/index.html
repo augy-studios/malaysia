@@ -53,6 +53,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
+    <link rel="stylesheet" href="/css/liquid-glass.css">
     <link rel="stylesheet" href="/css/themes.css">
     <link rel="stylesheet" href="/css/base.css">
     <link rel="stylesheet" href="/bus/bus.css">
@@ -302,6 +303,12 @@
                 <button class="mode-btn mode-btn-wide" type="button" data-mode="time" aria-pressed="false"><span data-icon="clock"></span>Time-based</button>
             </div>
             <p class="mode-note" id="modeNote" hidden></p>
+            <p class="modal-section-label">Graphics</p>
+            <div class="mode-toggle" role="group" aria-label="Graphics quality">
+                <button class="mode-btn" type="button" data-glass-quality="high" aria-pressed="true">High</button>
+                <button class="mode-btn" type="button" data-glass-quality="low" aria-pressed="false">Low</button>
+            </div>
+            <p class="mode-note">High is liquid glass. Low is plain frosted glass, for a slower device.</p>
             <p class="modal-section-label">Brand colour</p>
             <div class="swatch-grid" id="swatchGrid"></div>
         </div>
@@ -311,6 +318,7 @@
     <script src="/js/ui.js"></script>
     <script src="/js/theme.js"></script>
     <script src="/js/update.js"></script>
+    <script type="module" src="/js/glass.js"></script>
     <script src="/js/map-fullscreen.js"></script>
     <script src="/bus/bus.js"></script>
 </body>
