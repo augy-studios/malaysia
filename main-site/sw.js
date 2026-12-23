@@ -3,7 +3,7 @@
   browser compares this file byte for byte, so an unchanged version means no
   update is ever found and the update bar in js/update.js never shows.
 */
-const CACHE = "malaysia-boleh-v35";
+const CACHE = "malaysia-boleh-v36";
 const API_CACHE = "malaysia-boleh-api-v5";
 
 const ASSETS = [
@@ -19,6 +19,7 @@ const ASSETS = [
   "/js/update.js",
   "/js/map-fullscreen.js",
   "/js/glass.js",
+  "/js/glass-blobs.js",
   "/js/glass-page.js",
   "/weather/",
   "/weather/index.html",

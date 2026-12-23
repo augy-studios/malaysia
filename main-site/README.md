@@ -31,7 +31,7 @@ Every page fetches its data from this site's own `/api/*` serverless functions r
 The top bar, the dialogs and the full screen map's floating buttons are liquid
 glass, to `docs/liquid-glass-spec.md` at the repo root: they bend the page
 behind them in Chromium, and are frosted with lit edges elsewhere. Cards are
-content, so they stay plain. `js/glass-page.js` and `css/liquid-glass.css` are
+content, so they stay plain. `js/glass-page.js`, `js/glass-blobs.js` and `css/liquid-glass.css` are
 copied from the spec unchanged; `js/glass.js` says what is glass here. Graphics
 Low in the theme window brings back the plain frosted glass.
 
